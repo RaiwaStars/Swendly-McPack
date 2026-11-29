@@ -1,0 +1,8 @@
+{
+  "name": "swendly-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first Minecraft Bedrock texture and UI editor",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "jszip": "^3.10.1" }
+}
