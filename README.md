@@ -1,63 +1,51 @@
-🎨 SWENDLY Studio
+<div align="center">
 
-Create. Customize. Play.
+<h1>🎨 SWENDLY Studio</h1>
 
-SWENDLY Studio is a web-based editor designed for creating, customizing, and managing Minecraft Bedrock Resource Packs.
+<p><b>Create. Customize. Play.</b></p>
 
-🌐 Live Demo: https://swendly.apps.bot-hosting.cloud/
+<p>Minecraft Bedrock resource pack'lerini tarayıcıda oluştur, düzenle ve dışa aktar.</p>
 
-✨ Features
+<a href="https://swendly.apps.bot-hosting.cloud/">
+  <img src="https://img.shields.io/badge/Canlı_Demo-Aç-ff5fa2?style=for-the-badge" alt="Canlı Demo">
+</a>
 
-- 🎨 Pixel Studio — Create pixel textures from scratch.
-- 🖼️ Texture Editor — Open and edit existing textures.
-- 🧰 Advanced Tools — Pencil, eraser, bucket fill, color picker, undo and redo.
-- 📦 Import Support — Import ZIP and MCPACK resource packs.
-- 🚀 Export Support — Export your projects as ZIP or MCPACK.
-- 📝 Pack Metadata Editor — Customize pack name, description, author, version and cover icon.
-- 🔑 Automatic UUID Generation — Generate fresh UUIDs when exporting packs.
-- 🧩 UI Editor — Customize Minecraft Bedrock interface elements.
+<br><br>
 
-🤖 AI-Powered Recommendations
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Durum-Geliştiriliyor-5fd4ff?style=flat-square" alt="Durum">
 
-Get creative ideas and recommendations for your resource packs.
+</div>
 
-AI-assisted suggestions can help with:
+<br>
 
-- Texture design ideas
-- Color palette recommendations
-- Resource pack themes
-- Visual improvements
-- Creative design inspiration
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><b>🎨 Pixel Studio</b><br><sub>Sıfırdan doku çiz</sub></td>
+    <td align="center" width="25%"><b>🖼️ Doku Editörü</b><br><sub>Mevcut dokuları düzenle</sub></td>
+    <td align="center" width="25%"><b>📦 İçe Aktar</b><br><sub>ZIP ve MCPACK</sub></td>
+    <td align="center" width="25%"><b>🚀 Dışa Aktar</b><br><sub>ZIP ve MCPACK</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 Araçlar</b><br><sub>Kalem, silgi, boya, geri al</sub></td>
+    <td align="center"><b>📝 Pack Bilgileri</b><br><sub>Ad, yapımcı, sürüm, ikon</sub></td>
+    <td align="center"><b>🔑 Otomatik UUID</b><br><sub>Her export'ta yeni</sub></td>
+    <td align="center"><b>🧩 UI Editörü</b><br><sub>Bedrock arayüzü</sub></td>
+  </tr>
+</table>
 
-AI recommendation features are planned for future development.
+<br>
 
-🛠️ Built With
+<div align="center">
 
-- HTML5
-- CSS3
-- JavaScript
-- Node.js
-- JSZip
+### 🤖 Yakında: Yapay Zekâ Önerileri
+Doku fikirleri • Renk paletleri • Pack temaları • Görsel iyileştirmeler
 
-🚀 Getting Started
+<br>
 
-1. Open SWENDLY Studio.
-2. Create a new project or import an existing resource pack.
-3. Edit textures or create new ones with Pixel Studio.
-4. Customize your pack information.
-5. Export your finished project as ZIP or MCPACK.
+<sub>SWENDLY Studio aktif olarak geliştiriliyor.</sub>
 
-🎯 Our Goal
-
-Our goal is to make Minecraft Bedrock resource pack creation easier, more accessible, and more creative for everyone.
-
-📌 Development Status
-
-SWENDLY Studio is actively being developed. New features, improvements, and AI-assisted tools are planned.
-
----
-
-<p align="center">
-  <strong>SWENDLY Studio</strong><br>
-  Create. Customize. Play.
-</p>
+</div>
