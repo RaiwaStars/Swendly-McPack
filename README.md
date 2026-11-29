@@ -49,6 +49,7 @@
 ## Run Locally / Yerel Kurulum
 
 ```bash
+pkg install git
 git clone [https://github.com/RaiwaStars/Swendly-McPack.git](https://github.com/RaiwaStars/Swendly-McPack.git)
 cd Swendly-McPack
 npm install
