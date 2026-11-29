@@ -5,7 +5,7 @@
 <p><b>Create. Customize. Play.</b></p>
 
 <p>
-  <b>Open-source, browser-based Minecraft Bedrock resource pack maker and <code>.mcpack</code> editor built with Node.js.</b><br>
+  <b>Open-source, browser-based Minecraft Bedrock resource pack creator and <code>.mcpack</code> editor built with Node.js.</b><br>
   Minecraft Bedrock resource pack'lerini tarayıcıda oluştur, düzenle ve dışa aktar.
 </p>
 
@@ -25,31 +25,31 @@
 
 ---
 
-## About / Proje Hakkında
+## Overview / Proje Özeti
 
-**SWENDLY Studio** is a free, stylish, web-based **Minecraft Bedrock Edition resource pack creator and `.mcpack` editor**. Built with **Node.js** and licensed under the **MIT License**, it can be used directly online or self-hosted locally without ads or external desktop software.
+**SWENDLY Studio** is a free, open-source (**MIT License**), browser-based **Minecraft Bedrock Edition resource pack maker and `.mcpack` editor** built with **Node.js**. It runs both online via live demo and locally on your own device without intrusive ads or heavy desktop software.
 
-**SWENDLY Studio**, Minecraft Bedrock Edition için geliştirilmiş ücretsiz, modern ve açık kaynaklı (MIT lisanslı) bir **resource pack oluşturma ve `.mcpack` düzenleme** web uygulamasıdır. İster canlı demo üzerinden ister Node.js ile kendi cihazında yerel olarak çalıştırabilirsin.
+**SWENDLY Studio**, Minecraft Bedrock Edition için geliştirilmiş ücretsiz, açık kaynaklı (**MIT Lisanslı**) ve tarayıcı tabanlı bir **resource pack oluşturma ve `.mcpack` düzenleme** web uygulamasıdır. İster canlı web uygulaması üzerinden kullanabilir ister Node.js ile kendi cihazında yerel olarak çalıştırabilirsin.
 
 ## Key Features / Özellikler
 
-- **Pixel Studio:** Draw Minecraft textures from scratch in the browser *(Sıfırdan doku çiz)*.
-- **Texture Editor (Doku Editörü):** Edit existing block, item, and UI textures with pencil, eraser, fill bucket, and undo tools *(Mevcut dokuları düzenle)*.
+- **Pixel Studio:** Draw custom Minecraft textures from scratch directly in the browser *(Sıfırdan piksel doku çiz)*.
+- **Texture Editor:** Edit existing block, item, and pack textures with pencil, eraser, fill bucket, and undo tools *(Mevcut dokuları düzenle)*.
 - **Import & Export (`.zip` & `.mcpack`):** Import existing `.zip` or `.mcpack` packs and export ready-to-use Minecraft Bedrock packages *(ZIP ve MCPACK içe/dışa aktar)*.
-- **Automatic `manifest.json` & UUID Generation:** Generates fresh UUIDs automatically on every export along with custom pack name, author, version, and pack icon *(Her export'ta otomatik yeni UUID ve pack bilgileri)*.
-- **Bedrock UI Editor:** Customize Minecraft Bedrock JSON UI elements visually *(Bedrock arayüzü düzenleyici)*.
-- **Local & Self-Hostable:** Lightweight Node.js backend that runs locally on desktop or mobile environments *(Node.js ile yerel çalışma desteği)*.
+- **Pack Metadata & Automatic UUIDs:** Configure pack name, author, version, and pack icon, with automatic UUID generation on export *(Pack adı, yapımcı, sürüm, ikon ve her dışa aktarımda otomatik yeni UUID)*.
+- **Bedrock UI Editor:** Customize Minecraft Bedrock interface elements visually *(Bedrock arayüzü düzenleyici)*.
+- **Local & Open Source:** Built with Node.js, HTML5, CSS3, and JavaScript under the MIT License for local or hosted execution *(Node.js ile yerel çalışma ve açık kaynak kod)*.
 
-## When to Use SWENDLY Studio / Ne Zaman Kullanılır?
+## When to Use SWENDLY Studio / Ne Zaman Tercih Edilmeli?
 
-- You need a **free, browser-based `.mcpack` or Minecraft Bedrock texture editor** with zero installation.
-- You want an **open-source (MIT) alternative** to ad-heavy resource pack maker websites.
-- You need quick **automatic UUID generation** and `manifest.json` packaging when exporting Bedrock packs.
+- You want a **free, browser-based `.mcpack` and Bedrock texture editor** without installing heavy desktop tools.
+- You prefer **open-source software (MIT License)** with transparent code and local execution support.
+- You want a clean, ad-free workflow with automatic UUID generation for Minecraft Bedrock resource packs.
 
 ## Run Locally / Yerel Kurulum
 
 ```bash
-git clone [https://github.com/](https://github.com/)<kullanici-adin>/<repo-adin>.git
-cd <repo-adin>
+git clone [https://github.com/RaiwaStars/Swendly-McPack.git](https://github.com/RaiwaStars/Swendly-McPack.git)
+cd Swendly-McPack
 npm install
 npm start
