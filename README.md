@@ -1,24 +1,63 @@
-# SWENDLY Studio — ZIP Import Fix
+🎨 SWENDLY Studio
 
-## Kurulum
-1. Bu ZIP'i açıp içindeki `SWENDLY` klasörünü hosting projenin dosyalarıyla değiştir.
-2. Panelin verdiği portu `SERVER_PORT` ortam değişkeninde tanımla.
-3. Başlatma komutu: `npm start`
-4. `npm install` komutunu çalıştır.
+Create. Customize. Play.
 
-Sunucu `0.0.0.0` adresinde dinler. `/health` sağlık kontrolüdür.
+SWENDLY Studio is a web-based editor designed for creating, customizing, and managing Minecraft Bedrock Resource Packs.
 
-## Bu sürümdeki düzeltmeler
-- ZIP/MCPACK içindeki kök klasörü otomatik bulur; `resource_pack/`, üst klasörlü ZIP ve doğrudan pack arşivlerini destekler.
-- `manifest.json` ve `textures/` klasörünü ayrı ayrı arar; yalnızca kökte `manifest.json` olmasını şart koşmaz.
-- ZIP yollarındaki ters slash, üst dizin (`..`) ve mutlak yol girişlerini güvenlik için reddeder.
-- Bozuk/yanlış ZIP için daha açıklayıcı hata verir.
-- Dışa aktarırken paketin kök klasörünü kaldırır, orijinal dosyaları korur, değiştirilen PNG'leri doğru konuma koyar ve manifest'i koruyup eksikse üretir.
-- Mojang sürüm listesi ve ZIP indirme işlemi tarayıcıdan doğrudan GitHub'a gitmez; aynı sunucu üzerinden proxy kullanır. Böylece tarayıcı CORS engeline takılmaz.
-- ZIP motoru `jszip` bağımlılığıdır. `npm install` mutlaka çalıştırılmalıdır.
+🌐 Live Demo: https://swendly.apps.bot-hosting.cloud/
 
-## Önemli
-- Desteklenen içe aktarma: Minecraft Bedrock resource pack `.mcpack` veya `.zip`.
-- ZIP'in içinde `textures/` klasörü ve PNG dosyaları bulunmalıdır. Sadece Java Edition mod paketi veya rastgele ZIP, Bedrock resource pack olarak açılamaz.
-- Vanilla sürüm indirme, Mojang Bedrock Samples GitHub releases deposunun erişilebilir olmasına bağlıdır.
-- UI düzeni SWENDLY yerleşim dosyasıdır; tüm Bedrock dahili UI JSON şemalarının birebir düzenleyicisi değildir.
+✨ Features
+
+- 🎨 Pixel Studio — Create pixel textures from scratch.
+- 🖼️ Texture Editor — Open and edit existing textures.
+- 🧰 Advanced Tools — Pencil, eraser, bucket fill, color picker, undo and redo.
+- 📦 Import Support — Import ZIP and MCPACK resource packs.
+- 🚀 Export Support — Export your projects as ZIP or MCPACK.
+- 📝 Pack Metadata Editor — Customize pack name, description, author, version and cover icon.
+- 🔑 Automatic UUID Generation — Generate fresh UUIDs when exporting packs.
+- 🧩 UI Editor — Customize Minecraft Bedrock interface elements.
+
+🤖 AI-Powered Recommendations
+
+Get creative ideas and recommendations for your resource packs.
+
+AI-assisted suggestions can help with:
+
+- Texture design ideas
+- Color palette recommendations
+- Resource pack themes
+- Visual improvements
+- Creative design inspiration
+
+AI recommendation features are planned for future development.
+
+🛠️ Built With
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- JSZip
+
+🚀 Getting Started
+
+1. Open SWENDLY Studio.
+2. Create a new project or import an existing resource pack.
+3. Edit textures or create new ones with Pixel Studio.
+4. Customize your pack information.
+5. Export your finished project as ZIP or MCPACK.
+
+🎯 Our Goal
+
+Our goal is to make Minecraft Bedrock resource pack creation easier, more accessible, and more creative for everyone.
+
+📌 Development Status
+
+SWENDLY Studio is actively being developed. New features, improvements, and AI-assisted tools are planned.
+
+---
+
+<p align="center">
+  <strong>SWENDLY Studio</strong><br>
+  Create. Customize. Play.
+</p>
